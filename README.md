@@ -3,10 +3,10 @@
 BibTeX entries for the works of Koutian Wu.
 
 ```latex
-\bibliography{ktwu01}
+\bibliography{CITEME}
 ```
 
-Download: [`ktwu01.bib`](ktwu01.bib), also identically served at https://ktwu01.github.io/files/ktwu01.bib
+Download: [`CITEME.bib`](CITEME.bib). The copy at https://ktwu01.github.io/files/ktwu01.bib can lag behind this file.
 
 NOTE:
 The one served at https://ktwu01.github.io/publications could be wrong due to google scholar's citation of arXiv could be wrong.
